@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "studio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/bin/shiori-theme-studio-mcp.mjs",
+        "--plugin_root=${PLUGIN_ROOT}"
+      ]
+    }
+  }
+}

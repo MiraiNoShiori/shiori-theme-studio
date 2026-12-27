@@ -1,0 +1,57 @@
+{
+  "id": "shiori-midnight-dark",
+  "label": "Shiori · Midnight Desk",
+  "mode": "dark",
+  "seeds": {
+    "background": "#14141b",
+    "foreground": "#efeae6",
+    "primary": "#f2b279",
+    "primaryForeground": "#1c1410",
+    "codeForeground": "#f0adc0",
+    "sidebar": "#101016",
+    "card": "#1c1c26",
+    "homeGlow": "#f2b27926",
+    "border": "#e6d8cc1c",
+    "cardBorder": "#f2b2792e",
+    "link": "#98c6f8",
+    "success": "#93d4a8",
+    "warning": "#f2c272",
+    "error": "#f08a92",
+    "sidebarStrong": "#0c0c11",
+    "cardStrong": "#22222e",
+    "borderStrong": "#efe2d636",
+    "cardBorderStrong": "#f2b2794d"
+  },
+  "syntax": {
+    "comment": "#9492a6",
+    "punctuation": "#bdb8c4",
+    "property": "#98c6f8",
+    "deleted": "#f08a92",
+    "inserted": "#93d4a8",
+    "tag": "#f0adc0",
+    "constant": "#f2b279",
+    "number": "#f2c272",
+    "string": "#a4d9b4",
+    "attrName": "#f2b279",
+    "builtin": "#cbb4f2",
+    "operator": "#dfb39d",
+    "variable": "#efeae6",
+    "attrValue": "#a4d9b4",
+    "keyword": "#f0adc0",
+    "function": "#98c6f8",
+    "className": "#f2b279",
+    "regex": "#8ad4cf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiori-midnight-desk.webp",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chat": {
+      "src": "assets/shiori-midnight-desk.webp",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}

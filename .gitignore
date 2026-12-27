@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local release archives (upload via GitHub Releases instead of Git history)
+release/
+*.zip
+SHA256SUMS.txt
+
+# Local workspace delivery notes
+01-使用与说明.md
+02-验收与测试记录.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

@@ -1,0 +1,12 @@
+{
+  "name": "shiori-theme",
+  "displayName": "Shiori Themes & Studio",
+  "version": "2.0.0",
+  "description": "Custom Shiori & AuroraYouth UI themes (25 WCAG-verified presets) plus an interactive Theme Studio MCP App for uploading custom Home/Chat wallpapers, tuning opacity, and editing palettes live.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Shiori Theme Studio 自定义壁纸和配色",
+    "在 Theme Studio 中微调当前主题的粉嫩度和聊天壁纸透明度",
+    "打开 Theme Studio 上传一张新的本地壁纸并创建自定义皮肤"
+  ]
+}

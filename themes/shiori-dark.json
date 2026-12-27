@@ -1,0 +1,57 @@
+{
+  "id": "shiori-dark",
+  "label": "Shiori",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111520",
+    "foreground": "#ece7eb",
+    "primary": "#f0a3b8",
+    "primaryForeground": "#19121a",
+    "codeForeground": "#f5c98a",
+    "sidebar": "#0d1019",
+    "card": "#181d2b",
+    "homeGlow": "#f0a3b826",
+    "border": "#d9c5d21f",
+    "cardBorder": "#f0a3b82e",
+    "link": "#9ecbff",
+    "success": "#8fd4b2",
+    "warning": "#f4c47a",
+    "error": "#f28b96",
+    "sidebarStrong": "#0a0d14",
+    "cardStrong": "#1c2233",
+    "borderStrong": "#e4d1dd38",
+    "cardBorderStrong": "#f0a3b84d"
+  },
+  "syntax": {
+    "comment": "#8c96b0",
+    "punctuation": "#b8b4c4",
+    "property": "#9ecbff",
+    "deleted": "#f28b96",
+    "inserted": "#8fd4b2",
+    "tag": "#f0a3b8",
+    "constant": "#f5c98a",
+    "number": "#f4b982",
+    "string": "#9fd8b8",
+    "attrName": "#f5c98a",
+    "builtin": "#cbb2f7",
+    "operator": "#d9a9b8",
+    "variable": "#ece7eb",
+    "attrValue": "#9fd8b8",
+    "keyword": "#f0a3b8",
+    "function": "#9ecbff",
+    "className": "#f5c98a",
+    "regex": "#8ad4d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiori-winter-snow.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/shiori-winter-snow.webp",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}

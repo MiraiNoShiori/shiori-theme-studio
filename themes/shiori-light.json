@@ -1,0 +1,57 @@
+{
+  "id": "shiori-light",
+  "label": "Shiori",
+  "mode": "light",
+  "seeds": {
+    "background": "#faf6f7",
+    "foreground": "#2a242c",
+    "primary": "#b84a6b",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#2b6955",
+    "sidebar": "#f3ecee",
+    "card": "#ffffff",
+    "homeGlow": "#e89cb233",
+    "border": "#4a34401c",
+    "cardBorder": "#b84a6b29",
+    "link": "#2b6496",
+    "success": "#2c7356",
+    "warning": "#9a5c12",
+    "error": "#b8374b",
+    "sidebarStrong": "#ece2e5",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#4a344033",
+    "cardBorderStrong": "#b84a6b47"
+  },
+  "syntax": {
+    "comment": "#706673",
+    "punctuation": "#635a66",
+    "property": "#2b6496",
+    "deleted": "#b8374b",
+    "inserted": "#2c7356",
+    "tag": "#b84a6b",
+    "constant": "#9a5c12",
+    "number": "#a1541d",
+    "string": "#2b6955",
+    "attrName": "#8f541a",
+    "builtin": "#6e4b9e",
+    "operator": "#7d4558",
+    "variable": "#2a242c",
+    "attrValue": "#2b6955",
+    "keyword": "#b84a6b",
+    "function": "#2b6496",
+    "className": "#8f541a",
+    "regex": "#1f6e73"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiori-frontal-sakura.webp",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chat": {
+      "src": "assets/shiori-frontal-sakura.webp",
+      "rendering": "auto",
+      "opacity": 0.12
+    }
+  }
+}

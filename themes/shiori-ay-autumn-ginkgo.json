@@ -1,0 +1,57 @@
+{
+  "id": "shiori-ay-autumn-ginkgo",
+  "label": "Shiori · Autumn Ginkgo",
+  "mode": "light",
+  "seeds": {
+    "background": "#fce0ea",
+    "foreground": "#4a1f32",
+    "primary": "#cf3b75",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#ad2b61",
+    "sidebar": "#f7cde0",
+    "card": "#ffeef4",
+    "homeGlow": "#ff80b059",
+    "border": "#d94f8630",
+    "cardBorder": "#de548c45",
+    "link": "#4754b3",
+    "success": "#247356",
+    "warning": "#9e5312",
+    "error": "#c42b52",
+    "sidebarStrong": "#f2bdd5",
+    "cardStrong": "#fff5f8",
+    "borderStrong": "#cf3b754d",
+    "cardBorderStrong": "#cf3b7566"
+  },
+  "syntax": {
+    "comment": "#874a66",
+    "punctuation": "#7d4560",
+    "property": "#4754b3",
+    "deleted": "#c42b52",
+    "inserted": "#247356",
+    "tag": "#cf3b75",
+    "constant": "#9e5312",
+    "number": "#ad4824",
+    "string": "#247356",
+    "attrName": "#9e5312",
+    "builtin": "#7e44a8",
+    "operator": "#ad2b61",
+    "variable": "#4a1f32",
+    "attrValue": "#247356",
+    "keyword": "#cf3b75",
+    "function": "#4754b3",
+    "className": "#9e5312",
+    "regex": "#1f6c75"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ay-autumn-ginkgo.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/ay-autumn-ginkgo.webp",
+      "rendering": "auto",
+      "opacity": 0.18
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "shiori-bluehour-dark",
+  "label": "Shiori · Blue Hour",
+  "mode": "dark",
+  "seeds": {
+    "background": "#101424",
+    "foreground": "#eae9f2",
+    "primary": "#d99ce8",
+    "primaryForeground": "#181224",
+    "codeForeground": "#f5c78e",
+    "sidebar": "#0c0f1c",
+    "card": "#171d31",
+    "homeGlow": "#c490e428",
+    "border": "#c8c4e61f",
+    "cardBorder": "#d99ce82e",
+    "link": "#8fc8ff",
+    "success": "#87d4b8",
+    "warning": "#f4c37d",
+    "error": "#f2889b",
+    "sidebarStrong": "#090b16",
+    "cardStrong": "#1c233b",
+    "borderStrong": "#d5d1f038",
+    "cardBorderStrong": "#d99ce84d"
+  },
+  "syntax": {
+    "comment": "#8c95b8",
+    "punctuation": "#b3b6cc",
+    "property": "#8fc8ff",
+    "deleted": "#f2889b",
+    "inserted": "#87d4b8",
+    "tag": "#f0a3c2",
+    "constant": "#f5c78e",
+    "number": "#f2b880",
+    "string": "#94d9bd",
+    "attrName": "#f5c78e",
+    "builtin": "#d99ce8",
+    "operator": "#c9a8e0",
+    "variable": "#eae9f2",
+    "attrValue": "#94d9bd",
+    "keyword": "#d99ce8",
+    "function": "#8fc8ff",
+    "className": "#f5c78e",
+    "regex": "#82d4dc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiori-bluehour-touge.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/shiori-bluehour-touge.webp",
+      "rendering": "auto",
+      "opacity": 0.15
+    }
+  }
+}
